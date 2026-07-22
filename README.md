@@ -1,6 +1,6 @@
 # [As Simple As A Rack (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=1542008585)
 
-![Image](https://i.imgur.com/buuPQel.png)
+![Image](https://img.litet.net/logos/Info.png)
 
 Update of kaptain_kaverns mod
 https://steamcommunity.com/sharedfiles/filedetails/?id=966027099
@@ -10,9 +10,9 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=966027099
 - The racks can be used to hold up a roof.
 - Also adds a simple Ceiling Light
 
-![Image](https://i.imgur.com/pufA0kM.png)
+![Image](https://img.litet.net/logos/Notice.png)
 	
-![Image](https://i.imgur.com/Z4GOv8H.png)
+![Image](https://img.litet.net/logos/OriginalDescription.png)
 
 - Add simple racked storage solutions, all structures need a bit of metal as frame. They are declined in various size and can be constructed from stone, wood or rock.
 - Also add refrigerated storage solutions, accessible after "Air Conditioning" research. They are declined in the same sizes and can be constructed from stone, wood or rock + a fixed amount of steel and components.
@@ -43,13 +43,13 @@ Graphical assets from Terra Firma by Saularian.
 ==============================================================
 
 
-![Image](https://i.imgur.com/PwoNOj4.png)
+![Image](https://img.litet.net/logos/ReportingIssues.png)
 
 
 
 -  See if the the error persists if you just have this mod and its requirements active.
 -  If not, try adding your other mods until it happens again.
--  Post your error-log using [HugsLib](https://steamcommunity.com/workshop/filedetails/?id=818773962) or the standalone [Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404) and command Ctrl+F12
+-  Always post your log using the [Log Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404)
 -  For best support, please use the Discord-channel for error-reporting.
 -  Do not report errors by making a discussion-thread, I get no notification of that.
 -  If you have the solution for a problem, please post it to the GitHub repository.
@@ -57,4 +57,4 @@ Graphical assets from Terra Firma by Saularian.
 
  
 
-[![Image](https://img.shields.io/github/v/release/emipa606/AsSimpleAsARack?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/1542008585) | tags:  refrigerated storage
+[![Image](https://img.shields.io/github/v/release/emipa606/AsSimpleAsARack?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/1542008585) | tags: refrigerated storage
